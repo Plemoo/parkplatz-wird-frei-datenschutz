@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#004d44">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Datenschutzerklärung für Parkplatz wird frei</title>
+  <meta name="description" content="Die Android-Testversion von Parkplatz wird frei läuft offline. Hier erfährst du, was auf deinem Gerät bleibt und wann deine Testmeldung verschwindet.">
+  <link rel="icon" href="symbol.png" type="image/png">
+  <style>
+    :root{--ink:#123b36;--teal:#00594e;--deep:#004d44;--mint:#87efd0;--muted:#486760;--paper:#fbfdfb;scrollbar-color:#69928a var(--paper)}
+    *{box-sizing:border-box}
+    body{margin:0;color:#253f3c;background:var(--paper);font:1.09rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+    ::selection{background:var(--mint);color:var(--ink)}
+    a{color:var(--teal);text-underline-offset:.2em;text-decoration-thickness:.07em;touch-action:manipulation;-webkit-tap-highlight-color:#87efd066}
+    a:hover,a:active{color:#002a25;text-decoration-thickness:.13em}
+    a:focus-visible,summary:focus-visible{outline:3px solid #bb5000;outline-offset:4px}
+    .skip{position:absolute;left:1rem;top:-10rem;padding:.65rem;background:white;z-index:2}
+    .skip:focus{top:1rem}
+    .wrap{width:min(66rem,90%);margin:auto}
+    header{background:var(--deep);color:white;position:relative;isolation:isolate;overflow:hidden}
+    .map{position:absolute;z-index:-1;right:max(-5rem,calc(50% - 44rem));top:0;height:100%;width:36%;max-width:29rem}
+    .brand{display:flex;gap:.8rem;align-items:center;font-size:1.15rem;font-weight:650;letter-spacing:-.02em;padding-top:1.75rem}
+    .brand img{border-radius:24%;outline:1px solid #87efd073}
+    h1,h2{line-height:1.18;letter-spacing:-.032em;margin:0;text-wrap:balance}
+    h1{font-size:clamp(1.5rem,5.55vw,3.55rem);margin:3.35rem 0 1rem}
+    .lead{font-size:clamp(1.12rem,2vw,1.37rem);line-height:1.5;max-width:min(66%,34rem);margin:0;text-wrap:pretty;color:#e5fff7}
+    .version{color:#b0efdc;font-size:.94rem;padding:1.4rem 0 2.85rem;margin:0}
+    .ref{font-size:.8em;vertical-align:super;padding:.1em .2em;line-height:0}
+    #quellen>a{display:block;min-height:2.8rem;padding:.5rem 0;font-size:1rem}
+    #quellen>a:target{background:#d6f6eb}
+    .shortcut{display:none}
+    main{display:grid;grid-template-columns:14.5rem minmax(0,40rem);gap:clamp(3rem,8vw,8rem);padding-block:3.6rem;justify-content:space-between}
+    nav{align-self:start;position:sticky;top:2rem;font-size:1rem}
+    nav strong{display:block;color:var(--muted);font-weight:550;margin-bottom:.75rem}
+    nav a{position:relative;display:flex;align-items:center;padding:.5rem 0 .5rem 1.65rem;min-height:2.9rem;text-decoration:none;font-weight:600}
+    nav a::before{content:'';position:absolute;left:5px;width:2px;height:100%;background:#a4d5c7}
+    nav a:first-of-type::before{top:50%;height:50%}nav a:last-child::before{bottom:50%;height:50%}
+    nav a::after{content:'';position:absolute;left:0;width:8px;height:8px;border:2px solid var(--teal);border-radius:100%;background:var(--paper)}
+    nav a:is(:hover,:focus-visible)::after{background:var(--teal)}
+    nav a:hover{text-decoration:underline}
+    section{scroll-margin:2rem}
+    h2{color:var(--ink);font-size:clamp(1.42rem,3vw,1.82rem)}
+    section:target h2{text-decoration:underline;text-decoration-color:#58cfad;text-underline-offset:.19em}
+    p{margin:.92rem 0 0;text-wrap:pretty}
+    section+section{margin-top:2.7rem}
+    footer{border-top:1px solid #c9ded8;color:var(--muted);font-size:.94rem;padding:1rem 0 2rem;display:flex;justify-content:space-between;align-items:center;gap:.65rem;flex-wrap:wrap}
+    footer a{display:inline-flex;align-items:center;min-height:2.8rem}
+    @media(max-width:54rem){
+      .wrap{width:min(39rem,89%)}main{display:block;padding-block:2rem}nav{display:none}.shortcut{display:inline-flex;color:white;align-items:center;min-height:2.8rem}.shortcut:focus-visible{outline-color:white}.shortcut:hover{color:var(--mint)}
+      h1{margin-top:2.8rem;font-size:clamp(1.4rem,7.25vw,2.95rem)}.brand{font-size:1.02rem;padding-top:1.35rem}
+      .lead{max-width:100%}.shortcut{margin-bottom:1rem}.map{width:45%;height:8.5rem;right:-3rem;top:-2rem;opacity:.63}
+      .version{padding:1rem 0 .1rem;font-size:.9rem}body{font-size:1.03rem}section+section{margin-top:2.2rem}
+    }
+    @media(max-width:25rem){.map{right:-4.6rem}}
+    @media print{header,header p.lead,header p.version{color:var(--ink);background:white}.map,nav,.skip,footer a{display:none}main{display:block}h2{break-after:avoid}h1{font-size:24pt;margin-top:1rem}.version,main{padding-block:.8rem}body{font-size:11pt}}
+  </style>
+</head>
+<body id="anfang">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header>
+    <svg class="map" aria-hidden="true" viewBox="0 0 460 380" preserveAspectRatio="xMidYMid slice" fill="none">
+      <g transform="rotate(-25 260 195)" stroke="#1c6a5e" stroke-width="4" stroke-linejoin="round">
+        <path d="M5 -100V450M79 -80V121H-80M79 121V236H-90M45 236V450M125 -90V39H245V-90M125 39V191H-60M125 121H480M245 39H570M183 -40V39M311 -40V121M365 39V400M445 -30V121M245 121V450M245 260H580M245 309H610M245 355H530M295 309V450M79 236H186V470M126 236V430M-60 328H245M245 191H580M420 190V470M186 121V236"/>
+        <path d="M-30 279H216Q245 279 245 250V146Q245 121 270 121H570" stroke="#398777" stroke-width="12"/>
+        <path d="M-30 279H216Q245 279 245 250V146Q245 121 270 121H570" stroke="#9cd7c6" stroke-width="2" stroke-dasharray="9 11"/>
+        <path d="M103 279H189" stroke="#87efd0" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="103" cy="279" r="7" fill="white" stroke="#87efd0"/><circle cx="189" cy="279" r="7" fill="white" stroke="#87efd0"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="brand"><img src="symbol.png" width="44" height="44" alt=""><span translate="no">Parkplatz wird frei</span></div>
+      <h1>Datenschutz<wbr>erklärung</h1>
+      <p class="lead">Deine Testmeldung bleibt auf deinem Gerät. Nach fünf Minuten verschwindet sie von der Karte.</p>
+      <p class="version">Android · Offline-Testversion 0.1.0 (Build 3)</p>
+      <a class="shortcut" href="#kontakt">Zum Datenschutzkontakt</a>
+    </div>
+  </header>
+  <main id="inhalt" class="wrap">
+    <nav aria-label="Inhaltsverzeichnis">
+      <strong>Auf dieser Seite</strong>
+      <a href="#app">Daten in der App</a>
+      <a href="#loeschen">Meldung löschen</a>
+      <a href="#play">Google Play</a>
+      <a href="#website">Diese Webseite</a>
+      <a href="#kontakt">Kontakt per E-Mail</a>
+      <a href="#rechte">Deine Rechte</a>
+      <a href="#quellen">Quellen</a>
+    </nav>
+    <article>
+      <section id="app">
+        <h2>Was speichert die App?</h2>
+        <p>Du wählst auf der Karte von Stuttgart-Mitte selbst einen Straßenabschnitt aus. „Parkplatz wird frei“ ermittelt deinen Standort nicht und zeichnet keine Fahrten auf. Die Karte ist Teil der App. Dein Gerät muss keine Kartendaten nachladen.</p>
+        <p>Die App merkt sich im Arbeitsspeicher, ob du sicher parkst oder mitfährst und welchen Abschnitt du ausgewählt hast. Wenn du eine Testmeldung setzt, speichert sie dort auch den Zeitpunkt und ob du die Meldung schon korrigiert hast. So zeigt sie das Alter der Meldung an und lässt eine Korrektur zu.</p>
+        <p>Die Testversion hat keine Internetberechtigung. Sie sendet keine Daten an den Anbieter, an andere Personen oder an Firebase. Es gibt keine Nutzerkonten, Werbung, Tracking- oder Analysedienste in der App.</p>
+      </section>
+      <section id="loeschen">
+        <h2>Wie lösche ich meine Meldung?</h2>
+        <p>Tippe auf <strong>„Meldung zurückziehen“</strong>. Sonst läuft die Meldung nach fünf Minuten ab. Eine Korrektur verlängert diese Zeit nicht.</p>
+        <p>Wenn du „Sperren“ wählst, die App beendest oder in eine andere App wechselst, endet die Sitzung. Dabei wird die Meldung gelöscht. Die App speichert keinen Verlauf und sendet später nichts nach. Es gibt keine Kopie auf einem Server.</p>
+      </section>
+      <section id="play">
+        <h2>Was passiert bei Google Play?</h2>
+        <p>Wenn du am Test teilnimmst, die App herunterlädst oder aktualisierst, kann Google unabhängig von der App Konto- und Gerätedaten verarbeiten.<a class="ref" href="#quelle3" aria-label="Quelle 3">[3]</a> Deine Testmeldung erhält Google von der App nicht.</p>
+      </section>
+      <section id="website">
+        <h2>Wenn du diese Webseite aufrufst</h2>
+        <p>Diese Seite liegt bei GitHub Pages. Dein Browser übermittelt beim Abruf technisch notwendige Daten wie deine IP-Adresse, den Zeitpunkt und Angaben zum Browser. GitHub protokolliert IP-Adressen zu Sicherheitszwecken.<a class="ref" href="#quelle1" aria-label="Quelle 1">[1]</a> Die Seite selbst setzt keine Cookies, lädt keine externen Schriftarten und verwendet keine Besuchsanalyse.</p>
+        <p>Die Bereitstellung und der sichere Betrieb dieser Seite sind berechtigte Interessen nach Art. 6 Abs. 1 Buchst. f DSGVO. GitHub bestimmt die Speicherdauer seiner Protokolle nach Zweck und gesetzlichen Pflichten. Die App verknüpft diese Daten nicht mit deinen Meldungen.</p>
+        <p>GitHub B.V. (Niederlande) und GitHub, Inc. (USA) können Daten auch in den USA verarbeiten. GitHub erläutert, wann dafür das EU-US Data Privacy Framework oder EU-Standardvertragsklauseln gelten.<a class="ref" href="#quelle2" aria-label="Quelle 2">[2]</a></p>
+      </section>
+      <section id="kontakt">
+        <h2>Kontakt per E-Mail</h2>
+        <p>Den Anbieter von „Parkplatz wird frei“ erreichst du bei Datenschutzfragen und für Support unter <a href="mailto:plemo@gmx.de">plemo@gmx.de</a>.</p>
+        <p>Eine Nachricht ist freiwillig. Für die Antwort sind deine E-Mail-Adresse und der Inhalt deiner Anfrage nötig. Bitte sende keine Kennzeichen, Standortdaten oder Zugangsdaten. Die App verschickt selbst keine E-Mails.</p>
+        <p>Bei der Zustellung verarbeitet GMX (1&amp;1 Mail &amp; Media GmbH) auch technische Versanddaten.<a class="ref" href="#quelle4" aria-label="Quelle 4">[4]</a></p>
+        <p>Rechtsgrundlage ist das berechtigte Interesse an der Beantwortung deiner Anfrage (Art. 6 Abs. 1 Buchst. f DSGVO). Für gesetzlich vorgeschriebene Auskünfte gilt Art. 6 Abs. 1 Buchst. c DSGVO.</p>
+        <p>Für die Bearbeitung wird deine Nachricht nur benötigt, bis die Anfrage geklärt ist. Danach ist sie zu löschen, sofern keine gesetzliche Aufbewahrungspflicht besteht.</p>
+      </section>
+      <section id="rechte">
+        <h2>Deine Rechte</h2>
+        <p>Du kannst Auskunft über deine personenbezogenen Daten sowie deren Berichtigung, Löschung oder die Einschränkung der Verarbeitung verlangen. Unter den gesetzlichen Voraussetzungen hast du auch das Recht auf Datenübertragbarkeit.</p>
+        <p><strong>Du kannst einer Verarbeitung aufgrund berechtigter Interessen aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben.</strong> Schreib dafür an <a href="mailto:plemo@gmx.de">plemo@gmx.de</a>.</p>
+        <p>Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, zum Beispiel an deinem Wohnort. Diese Rechte regeln die Artikel 15 bis 21 und 77 der DSGVO.<a class="ref" href="#quelle5" aria-label="Quelle 5">[5]</a></p>
+      </section>
+      <section id="quellen">
+        <h2>Quellen und weitere Informationen</h2>
+        <a id="quelle1" href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages">[1] GitHub Pages: Protokollierung von IP-Adressen</a>
+        <a id="quelle2" href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">[2] GitHub: Datenschutzerklärung</a>
+        <a id="quelle3" href="https://policies.google.com/privacy?hl=de">[3] Google: Datenschutzerklärung</a>
+        <a id="quelle4" href="https://www.gmx.net/datenschutz">[4] GMX: Datenschutzhinweise</a>
+        <a id="quelle5" href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679">[5] Datenschutz-Grundverordnung (DSGVO)</a>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap"><time datetime="2027-01-01">Stand: 1. Januar 2027</time><a href="#anfang">Zum Seitenanfang</a></footer>
+</body>
+</html>
